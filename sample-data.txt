@@ -1,0 +1,16 @@
+Election: 2024 State General Election
+Date: November 5, 2024
+Type: Gubernatorial
+Total Voters: 8500000
+
+Candidate: Maria Chen
+Party: Progressive
+Votes: 3200000
+
+Candidate: Robert Hayes
+Party: Conservative
+Votes: 4100000
+
+Candidate: Sandra Wells
+Party: Independent
+Votes: 320000
